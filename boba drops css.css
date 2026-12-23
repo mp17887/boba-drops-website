@@ -1,0 +1,59 @@
+body {
+	/*background styling*/
+	background-image: url(https://i.pinimg.com/736x/9b/c4/fb/9bc4fb9a4dbff86ac26d8c054b19fc2e.jpg);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	background-attachment: fixed;
+	/*end background styling*/
+	display: grid;
+	place-content: start center;
+	min-height: 100vh;
+	margin: 0;
+	text-align: center;
+}
+
+h1{
+	font-family: Georgia, serif;
+	font-style: italic;
+	font-weight: 100;
+	letter-spacing: 2px;
+	font-size: 45px;
+}
+
+p{
+	font-size: 16px;
+	font-family: New Century Schoolbook, TeX Gyre Schola, serif; 
+	padding: 10px;
+	border-radius: 12px;
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+.text-bg{
+	background-color: rgba(238, 179, 214, 0.5);
+}
+
+img{
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 10px;
+	box-shadow: 0 8px 15px 0;
+}
+
+h2{
+	font-size: 24px;
+	font-family: 'ms ui gothic', sans-serif;
+	letter-spacing: 1px;
+	font-weight: 1;
+}
+
+h3{
+	font-size: 16px;
+	font-weight: normal;
+}
+
+a{
+	color: black;
+}
